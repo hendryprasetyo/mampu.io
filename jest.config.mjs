@@ -17,6 +17,9 @@ const customJestConfig = {
   },
 
   collectCoverageFrom: [
+    // all app tsx files
+    "src/app/**/*.tsx",
+
     // components
     "src/components/**/*.{ts,tsx}",
 
@@ -25,9 +28,7 @@ const customJestConfig = {
 
     // exclude test files
     "!src/components/**/*.test.{ts,tsx}",
-
-    // app page
-    "src/app/page.tsx",
+    "!src/app/**/*.test.{ts,tsx}",
 
     // specific lib file
     "src/lib/utils.ts",

@@ -1,0 +1,17 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Layout Component should match snapshot 1`] = `
+<div>
+  <main
+    class="min-h-screen bg-white text-black"
+  >
+    <div
+      class="mx-auto flex min-h-screen max-w-7xl items-center justify-center px-6 py-10"
+    >
+      <div>
+        Snapshot Content
+      </div>
+    </div>
+  </main>
+</div>
+`;
