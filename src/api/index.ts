@@ -1,5 +1,6 @@
 import { axiosService } from "@/lib/AxiosService";
 import { BaseHeaderOptions, CallApiParams } from "@/types/api";
+import { IUser } from "@/types/response";
 
 export const urls = {
   users: "/users",
@@ -47,3 +48,9 @@ export async function callApi<TResponse = unknown, TBody = unknown>(
   }
   return response.data as TResponse;
 }
+
+export const getUsers = (): Promise<IUser[]> =>
+  callApi<IUser[]>({
+    endpoint: urls.users,
+    method: "get",
+  });

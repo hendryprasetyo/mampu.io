@@ -1,0 +1,526 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`UserLoading should render correctly (default) 1`] = `
+<div>
+  <div
+    class="grid gap-4 md:hidden"
+  >
+    <div
+      class="rounded-xl border bg-background p-4"
+    >
+      <div
+        class="space-y-4"
+      >
+        <div
+          class="space-y-2"
+        >
+          <div
+            class="animate-pulse rounded-md bg-muted h-5 w-40"
+            data-slot="skeleton"
+          />
+          <div
+            class="animate-pulse rounded-md bg-muted h-4 w-24"
+            data-slot="skeleton"
+          />
+        </div>
+        <div
+          class="space-y-3"
+        >
+          <div
+            class="flex items-center gap-2"
+          >
+            <div
+              class="animate-pulse bg-muted h-4 w-4 rounded-full"
+              data-slot="skeleton"
+            />
+            <div
+              class="animate-pulse rounded-md bg-muted h-4 w-full max-w-55"
+              data-slot="skeleton"
+            />
+          </div>
+          <div
+            class="flex items-center gap-2"
+          >
+            <div
+              class="animate-pulse bg-muted h-4 w-4 rounded-full"
+              data-slot="skeleton"
+            />
+            <div
+              class="animate-pulse rounded-md bg-muted h-4 w-32"
+              data-slot="skeleton"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="rounded-xl border bg-background p-4"
+    >
+      <div
+        class="space-y-4"
+      >
+        <div
+          class="space-y-2"
+        >
+          <div
+            class="animate-pulse rounded-md bg-muted h-5 w-40"
+            data-slot="skeleton"
+          />
+          <div
+            class="animate-pulse rounded-md bg-muted h-4 w-24"
+            data-slot="skeleton"
+          />
+        </div>
+        <div
+          class="space-y-3"
+        >
+          <div
+            class="flex items-center gap-2"
+          >
+            <div
+              class="animate-pulse bg-muted h-4 w-4 rounded-full"
+              data-slot="skeleton"
+            />
+            <div
+              class="animate-pulse rounded-md bg-muted h-4 w-full max-w-55"
+              data-slot="skeleton"
+            />
+          </div>
+          <div
+            class="flex items-center gap-2"
+          >
+            <div
+              class="animate-pulse bg-muted h-4 w-4 rounded-full"
+              data-slot="skeleton"
+            />
+            <div
+              class="animate-pulse rounded-md bg-muted h-4 w-32"
+              data-slot="skeleton"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="rounded-xl border bg-background p-4"
+    >
+      <div
+        class="space-y-4"
+      >
+        <div
+          class="space-y-2"
+        >
+          <div
+            class="animate-pulse rounded-md bg-muted h-5 w-40"
+            data-slot="skeleton"
+          />
+          <div
+            class="animate-pulse rounded-md bg-muted h-4 w-24"
+            data-slot="skeleton"
+          />
+        </div>
+        <div
+          class="space-y-3"
+        >
+          <div
+            class="flex items-center gap-2"
+          >
+            <div
+              class="animate-pulse bg-muted h-4 w-4 rounded-full"
+              data-slot="skeleton"
+            />
+            <div
+              class="animate-pulse rounded-md bg-muted h-4 w-full max-w-55"
+              data-slot="skeleton"
+            />
+          </div>
+          <div
+            class="flex items-center gap-2"
+          >
+            <div
+              class="animate-pulse bg-muted h-4 w-4 rounded-full"
+              data-slot="skeleton"
+            />
+            <div
+              class="animate-pulse rounded-md bg-muted h-4 w-32"
+              data-slot="skeleton"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="rounded-xl border bg-background p-4"
+    >
+      <div
+        class="space-y-4"
+      >
+        <div
+          class="space-y-2"
+        >
+          <div
+            class="animate-pulse rounded-md bg-muted h-5 w-40"
+            data-slot="skeleton"
+          />
+          <div
+            class="animate-pulse rounded-md bg-muted h-4 w-24"
+            data-slot="skeleton"
+          />
+        </div>
+        <div
+          class="space-y-3"
+        >
+          <div
+            class="flex items-center gap-2"
+          >
+            <div
+              class="animate-pulse bg-muted h-4 w-4 rounded-full"
+              data-slot="skeleton"
+            />
+            <div
+              class="animate-pulse rounded-md bg-muted h-4 w-full max-w-55"
+              data-slot="skeleton"
+            />
+          </div>
+          <div
+            class="flex items-center gap-2"
+          >
+            <div
+              class="animate-pulse bg-muted h-4 w-4 rounded-full"
+              data-slot="skeleton"
+            />
+            <div
+              class="animate-pulse rounded-md bg-muted h-4 w-32"
+              data-slot="skeleton"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="rounded-xl border bg-background p-4"
+    >
+      <div
+        class="space-y-4"
+      >
+        <div
+          class="space-y-2"
+        >
+          <div
+            class="animate-pulse rounded-md bg-muted h-5 w-40"
+            data-slot="skeleton"
+          />
+          <div
+            class="animate-pulse rounded-md bg-muted h-4 w-24"
+            data-slot="skeleton"
+          />
+        </div>
+        <div
+          class="space-y-3"
+        >
+          <div
+            class="flex items-center gap-2"
+          >
+            <div
+              class="animate-pulse bg-muted h-4 w-4 rounded-full"
+              data-slot="skeleton"
+            />
+            <div
+              class="animate-pulse rounded-md bg-muted h-4 w-full max-w-55"
+              data-slot="skeleton"
+            />
+          </div>
+          <div
+            class="flex items-center gap-2"
+          >
+            <div
+              class="animate-pulse bg-muted h-4 w-4 rounded-full"
+              data-slot="skeleton"
+            />
+            <div
+              class="animate-pulse rounded-md bg-muted h-4 w-32"
+              data-slot="skeleton"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="rounded-xl border bg-background p-4"
+    >
+      <div
+        class="space-y-4"
+      >
+        <div
+          class="space-y-2"
+        >
+          <div
+            class="animate-pulse rounded-md bg-muted h-5 w-40"
+            data-slot="skeleton"
+          />
+          <div
+            class="animate-pulse rounded-md bg-muted h-4 w-24"
+            data-slot="skeleton"
+          />
+        </div>
+        <div
+          class="space-y-3"
+        >
+          <div
+            class="flex items-center gap-2"
+          >
+            <div
+              class="animate-pulse bg-muted h-4 w-4 rounded-full"
+              data-slot="skeleton"
+            />
+            <div
+              class="animate-pulse rounded-md bg-muted h-4 w-full max-w-55"
+              data-slot="skeleton"
+            />
+          </div>
+          <div
+            class="flex items-center gap-2"
+          >
+            <div
+              class="animate-pulse bg-muted h-4 w-4 rounded-full"
+              data-slot="skeleton"
+            />
+            <div
+              class="animate-pulse rounded-md bg-muted h-4 w-32"
+              data-slot="skeleton"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div
+    class="hidden md:block"
+  >
+    <div
+      class="overflow-hidden rounded-xl border"
+    >
+      <div
+        class="border-b bg-muted/50 px-6 py-4"
+      >
+        <div
+          class="grid grid-cols-4 gap-4"
+        >
+          <div
+            class="animate-pulse rounded-md bg-muted h-4 w-20"
+            data-slot="skeleton"
+          />
+          <div
+            class="animate-pulse rounded-md bg-muted h-4 w-20"
+            data-slot="skeleton"
+          />
+          <div
+            class="animate-pulse rounded-md bg-muted h-4 w-20"
+            data-slot="skeleton"
+          />
+          <div
+            class="animate-pulse rounded-md bg-muted h-4 w-20"
+            data-slot="skeleton"
+          />
+        </div>
+      </div>
+      <div
+        class="divide-y"
+      >
+        <div
+          class="grid grid-cols-4 gap-4 px-6 py-5"
+        >
+          <div
+            class="space-y-2"
+          >
+            <div
+              class="animate-pulse rounded-md bg-muted h-4 w-36"
+              data-slot="skeleton"
+            />
+            <div
+              class="animate-pulse rounded-md bg-muted h-3 w-20"
+              data-slot="skeleton"
+            />
+          </div>
+          <div
+            class="animate-pulse rounded-md bg-muted h-4 w-48"
+            data-slot="skeleton"
+          />
+          <div
+            class="animate-pulse rounded-md bg-muted h-4 w-28"
+            data-slot="skeleton"
+          />
+          <div
+            class="flex gap-2"
+          >
+            <div
+              class="animate-pulse bg-muted h-6 w-20 rounded-full"
+              data-slot="skeleton"
+            />
+          </div>
+        </div>
+        <div
+          class="grid grid-cols-4 gap-4 px-6 py-5"
+        >
+          <div
+            class="space-y-2"
+          >
+            <div
+              class="animate-pulse rounded-md bg-muted h-4 w-36"
+              data-slot="skeleton"
+            />
+            <div
+              class="animate-pulse rounded-md bg-muted h-3 w-20"
+              data-slot="skeleton"
+            />
+          </div>
+          <div
+            class="animate-pulse rounded-md bg-muted h-4 w-48"
+            data-slot="skeleton"
+          />
+          <div
+            class="animate-pulse rounded-md bg-muted h-4 w-28"
+            data-slot="skeleton"
+          />
+          <div
+            class="flex gap-2"
+          >
+            <div
+              class="animate-pulse bg-muted h-6 w-20 rounded-full"
+              data-slot="skeleton"
+            />
+          </div>
+        </div>
+        <div
+          class="grid grid-cols-4 gap-4 px-6 py-5"
+        >
+          <div
+            class="space-y-2"
+          >
+            <div
+              class="animate-pulse rounded-md bg-muted h-4 w-36"
+              data-slot="skeleton"
+            />
+            <div
+              class="animate-pulse rounded-md bg-muted h-3 w-20"
+              data-slot="skeleton"
+            />
+          </div>
+          <div
+            class="animate-pulse rounded-md bg-muted h-4 w-48"
+            data-slot="skeleton"
+          />
+          <div
+            class="animate-pulse rounded-md bg-muted h-4 w-28"
+            data-slot="skeleton"
+          />
+          <div
+            class="flex gap-2"
+          >
+            <div
+              class="animate-pulse bg-muted h-6 w-20 rounded-full"
+              data-slot="skeleton"
+            />
+          </div>
+        </div>
+        <div
+          class="grid grid-cols-4 gap-4 px-6 py-5"
+        >
+          <div
+            class="space-y-2"
+          >
+            <div
+              class="animate-pulse rounded-md bg-muted h-4 w-36"
+              data-slot="skeleton"
+            />
+            <div
+              class="animate-pulse rounded-md bg-muted h-3 w-20"
+              data-slot="skeleton"
+            />
+          </div>
+          <div
+            class="animate-pulse rounded-md bg-muted h-4 w-48"
+            data-slot="skeleton"
+          />
+          <div
+            class="animate-pulse rounded-md bg-muted h-4 w-28"
+            data-slot="skeleton"
+          />
+          <div
+            class="flex gap-2"
+          >
+            <div
+              class="animate-pulse bg-muted h-6 w-20 rounded-full"
+              data-slot="skeleton"
+            />
+          </div>
+        </div>
+        <div
+          class="grid grid-cols-4 gap-4 px-6 py-5"
+        >
+          <div
+            class="space-y-2"
+          >
+            <div
+              class="animate-pulse rounded-md bg-muted h-4 w-36"
+              data-slot="skeleton"
+            />
+            <div
+              class="animate-pulse rounded-md bg-muted h-3 w-20"
+              data-slot="skeleton"
+            />
+          </div>
+          <div
+            class="animate-pulse rounded-md bg-muted h-4 w-48"
+            data-slot="skeleton"
+          />
+          <div
+            class="animate-pulse rounded-md bg-muted h-4 w-28"
+            data-slot="skeleton"
+          />
+          <div
+            class="flex gap-2"
+          >
+            <div
+              class="animate-pulse bg-muted h-6 w-20 rounded-full"
+              data-slot="skeleton"
+            />
+          </div>
+        </div>
+        <div
+          class="grid grid-cols-4 gap-4 px-6 py-5"
+        >
+          <div
+            class="space-y-2"
+          >
+            <div
+              class="animate-pulse rounded-md bg-muted h-4 w-36"
+              data-slot="skeleton"
+            />
+            <div
+              class="animate-pulse rounded-md bg-muted h-3 w-20"
+              data-slot="skeleton"
+            />
+          </div>
+          <div
+            class="animate-pulse rounded-md bg-muted h-4 w-48"
+            data-slot="skeleton"
+          />
+          <div
+            class="animate-pulse rounded-md bg-muted h-4 w-28"
+            data-slot="skeleton"
+          />
+          <div
+            class="flex gap-2"
+          >
+            <div
+              class="animate-pulse bg-muted h-6 w-20 rounded-full"
+              data-slot="skeleton"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

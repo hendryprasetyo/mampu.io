@@ -1,0 +1,192 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`UserTable should render correctly 1`] = `
+<div>
+  <div
+    class="overflow-hidden rounded-xl border"
+  >
+    <div
+      class="relative w-full overflow-x-auto"
+      data-slot="table-container"
+    >
+      <table
+        class="w-full caption-bottom text-sm"
+        data-slot="table"
+      >
+        <thead
+          class="[&_tr]:border-b"
+          data-slot="table-header"
+        >
+          <tr
+            class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted"
+            data-slot="table-row"
+          >
+            <th
+              class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&:has([role=checkbox])]:pr-0"
+              data-slot="table-head"
+            >
+              <button
+                class="group/button inline-flex shrink-0 items-center justify-center border border-transparent bg-clip-padding whitespace-nowrap transition-all outline-none select-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 active:not-aria-[haspopup]:translate-y-px disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-3 aria-invalid:ring-destructive/20 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40 [&_svg]:pointer-events-none [&_svg]:shrink-0 hover:text-foreground aria-expanded:bg-muted aria-expanded:text-foreground dark:hover:bg-muted/50 gap-1 rounded-[min(var(--radius-md),12px)] text-[0.8rem] in-data-[slot=button-group]:rounded-lg has-data-[icon=inline-end]:pr-1.5 has-data-[icon=inline-start]:pl-1.5 [&_svg:not([class*='size-'])]:size-3.5 h-auto p-0 font-semibold hover:bg-transparent"
+                data-size="sm"
+                data-slot="button"
+                data-variant="ghost"
+              >
+                Name
+                <span
+                  class="ml-2"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-arrow-up-down size-4"
+                    fill="none"
+                    height="24"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="24"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="m21 16-4 4-4-4"
+                    />
+                    <path
+                      d="M17 20V4"
+                    />
+                    <path
+                      d="m3 8 4-4 4 4"
+                    />
+                    <path
+                      d="M7 4v16"
+                    />
+                  </svg>
+                </span>
+              </button>
+            </th>
+            <th
+              class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&:has([role=checkbox])]:pr-0"
+              data-slot="table-head"
+            >
+              Email
+            </th>
+            <th
+              class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&:has([role=checkbox])]:pr-0"
+              data-slot="table-head"
+            >
+              Website
+            </th>
+            <th
+              class="h-10 px-2 text-left align-middle font-medium whitespace-nowrap text-foreground [&:has([role=checkbox])]:pr-0"
+              data-slot="table-head"
+            >
+              Action
+            </th>
+          </tr>
+        </thead>
+        <tbody
+          class="[&_tr:last-child]:border-0"
+          data-slot="table-body"
+        >
+          <tr
+            class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted cursor-pointer"
+            data-slot="table-row"
+          >
+            <td
+              class="p-2 align-middle whitespace-nowrap [&:has([role=checkbox])]:pr-0"
+              data-slot="table-cell"
+            >
+              <div>
+                <p
+                  class="font-medium"
+                >
+                  John Doe
+                </p>
+                <p
+                  class="text-sm text-muted-foreground"
+                >
+                  @
+                  john
+                </p>
+              </div>
+            </td>
+            <td
+              class="p-2 align-middle whitespace-nowrap [&:has([role=checkbox])]:pr-0"
+              data-slot="table-cell"
+            >
+              john@mail.com
+            </td>
+            <td
+              class="p-2 align-middle whitespace-nowrap [&:has([role=checkbox])]:pr-0"
+              data-slot="table-cell"
+            >
+              <a
+                class="text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
+                href="https://example.com"
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                example.com
+              </a>
+            </td>
+            <td
+              class="p-2 align-middle whitespace-nowrap [&:has([role=checkbox])]:pr-0"
+              data-slot="table-cell"
+            >
+              Detail
+            </td>
+          </tr>
+          <tr
+            class="border-b transition-colors hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted cursor-pointer"
+            data-slot="table-row"
+          >
+            <td
+              class="p-2 align-middle whitespace-nowrap [&:has([role=checkbox])]:pr-0"
+              data-slot="table-cell"
+            >
+              <div>
+                <p
+                  class="font-medium"
+                >
+                  Jane Doe
+                </p>
+                <p
+                  class="text-sm text-muted-foreground"
+                >
+                  @
+                  jane
+                </p>
+              </div>
+            </td>
+            <td
+              class="p-2 align-middle whitespace-nowrap [&:has([role=checkbox])]:pr-0"
+              data-slot="table-cell"
+            >
+              jane@mail.com
+            </td>
+            <td
+              class="p-2 align-middle whitespace-nowrap [&:has([role=checkbox])]:pr-0"
+              data-slot="table-cell"
+            >
+              <a
+                class="text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
+                href="https://test.com"
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                https://test.com
+              </a>
+            </td>
+            <td
+              class="p-2 align-middle whitespace-nowrap [&:has([role=checkbox])]:pr-0"
+              data-slot="table-cell"
+            >
+              Detail
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+`;
