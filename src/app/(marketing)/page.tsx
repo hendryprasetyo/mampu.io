@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import HomePage from "./_components/HomePage";
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
@@ -19,5 +20,5 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default function Index() {
-  return <div>hellow world!</div>;
+  return <HomePage />;
 }
