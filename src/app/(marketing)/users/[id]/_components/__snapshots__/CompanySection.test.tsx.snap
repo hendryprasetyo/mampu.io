@@ -1,0 +1,108 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`CompanySection should match snapshot 1`] = `
+<div>
+  <div
+    class="bg-card border rounded-xl p-6"
+  >
+    <h2
+      class="text-lg font-bold mb-4 flex items-center gap-2"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-building size-5 text-primary"
+        fill="none"
+        height="24"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M12 10h.01"
+        />
+        <path
+          d="M12 14h.01"
+        />
+        <path
+          d="M12 6h.01"
+        />
+        <path
+          d="M16 10h.01"
+        />
+        <path
+          d="M16 14h.01"
+        />
+        <path
+          d="M16 6h.01"
+        />
+        <path
+          d="M8 10h.01"
+        />
+        <path
+          d="M8 14h.01"
+        />
+        <path
+          d="M8 6h.01"
+        />
+        <path
+          d="M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3"
+        />
+        <rect
+          height="20"
+          rx="2"
+          width="16"
+          x="4"
+          y="2"
+        />
+      </svg>
+      Company Information
+    </h2>
+    <div
+      class="space-y-4"
+    >
+      <div>
+        <p
+          class="text-sm text-muted-foreground mb-1"
+        >
+          Company Name
+        </p>
+        <p
+          class="font-semibold"
+        >
+          Romaguera-Crona
+        </p>
+      </div>
+      <div>
+        <p
+          class="text-sm text-muted-foreground mb-1"
+        >
+          Catchphrase
+        </p>
+        <p
+          class="text-foreground italic line-clamp-2"
+        >
+          "
+          Multi-layered client-server neural-net
+          "
+        </p>
+      </div>
+      <div>
+        <p
+          class="text-sm text-muted-foreground mb-1"
+        >
+          Business
+        </p>
+        <p
+          class="text-foreground line-clamp-2"
+        >
+          harness real-time e-markets
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+`;

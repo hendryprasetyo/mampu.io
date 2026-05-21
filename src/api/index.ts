@@ -1,6 +1,7 @@
 import { axiosService } from "@/lib/AxiosService";
 import { BaseHeaderOptions, CallApiParams } from "@/types/api";
-import { IUser } from "@/types/response";
+import { IBaseQueryParams } from "@/types/request";
+import { IPostResponse, ITodoResponse, IUser } from "@/types/response";
 
 export const urls = {
   users: "/users",
@@ -53,4 +54,24 @@ export const getUsers = (): Promise<IUser[]> =>
   callApi<IUser[]>({
     endpoint: urls.users,
     method: "get",
+  });
+
+export const getUserDetail = (id: number): Promise<IUser> =>
+  callApi<IUser>({
+    endpoint: `${urls.users}/${id}`,
+    method: "get",
+  });
+
+export const getPosts = (params?: IBaseQueryParams): Promise<IPostResponse[]> =>
+  callApi<IPostResponse[]>({
+    endpoint: urls.posts,
+    method: "get",
+    params,
+  });
+
+export const getTodos = (params?: IBaseQueryParams): Promise<ITodoResponse[]> =>
+  callApi<ITodoResponse[]>({
+    endpoint: urls.todos,
+    method: "get",
+    params,
   });

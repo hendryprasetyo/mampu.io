@@ -1,0 +1,202 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ContactSection should render correctly 1`] = `
+<div>
+  <div
+    class="group relative bg-card border rounded-xl p-4 hover:border-primary/50 transition-all duration-300 hover:shadow-md"
+  >
+    <div
+      class="absolute inset-0 bg-linear-to-br from-primary/5 via-transparent to-transparent opacity-0 group-hover:opacity-100 rounded-xl transition-opacity"
+    />
+    <div
+      class="relative"
+    >
+      <div
+        class="flex items-start justify-between mb-2"
+      >
+        <p
+          class="text-sm font-medium text-muted-foreground uppercase tracking-wide"
+        >
+          Email
+        </p>
+      </div>
+      <div
+        class="flex items-center gap-3 min-w-0"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-mail size-5 text-primary shrink-0"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"
+          />
+          <rect
+            height="16"
+            rx="2"
+            width="20"
+            x="2"
+            y="4"
+          />
+        </svg>
+        <p
+          class="text-foreground break-all"
+        >
+          john@example.com
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`ContactSection should render external link correctly 1`] = `
+<div>
+  <div
+    class="group relative bg-card border rounded-xl p-4 hover:border-primary/50 transition-all duration-300 hover:shadow-md"
+  >
+    <div
+      class="absolute inset-0 bg-linear-to-br from-primary/5 via-transparent to-transparent opacity-0 group-hover:opacity-100 rounded-xl transition-opacity"
+    />
+    <div
+      class="relative"
+    >
+      <div
+        class="flex items-start justify-between mb-2"
+      >
+        <p
+          class="text-sm font-medium text-muted-foreground uppercase tracking-wide"
+        >
+          Website
+        </p>
+      </div>
+      <div
+        class="flex items-center gap-3 min-w-0"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-mail size-5 text-primary shrink-0"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"
+          />
+          <rect
+            height="16"
+            rx="2"
+            width="20"
+            x="2"
+            y="4"
+          />
+        </svg>
+        <a
+          class="text-foreground hover:text-primary transition-colors flex items-center gap-2 group/link break-all"
+          href="https://example.com"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          example.com
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-external-link size-4 opacity-0 group-hover/link:opacity-100 transition-opacity shrink-0"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M15 3h6v6"
+            />
+            <path
+              d="M10 14 21 3"
+            />
+            <path
+              d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+            />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`ContactSection should render internal link correctly 1`] = `
+<div>
+  <div
+    class="group relative bg-card border rounded-xl p-4 hover:border-primary/50 transition-all duration-300 hover:shadow-md"
+  >
+    <div
+      class="absolute inset-0 bg-linear-to-br from-primary/5 via-transparent to-transparent opacity-0 group-hover:opacity-100 rounded-xl transition-opacity"
+    />
+    <div
+      class="relative"
+    >
+      <div
+        class="flex items-start justify-between mb-2"
+      >
+        <p
+          class="text-sm font-medium text-muted-foreground uppercase tracking-wide"
+        >
+          Email
+        </p>
+      </div>
+      <div
+        class="flex items-center gap-3 min-w-0"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-mail size-5 text-primary shrink-0"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"
+          />
+          <rect
+            height="16"
+            rx="2"
+            width="20"
+            x="2"
+            y="4"
+          />
+        </svg>
+        <a
+          class="text-foreground hover:text-primary transition-colors truncate"
+          href="mailto:john@example.com"
+        >
+          john@example.com
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+`;

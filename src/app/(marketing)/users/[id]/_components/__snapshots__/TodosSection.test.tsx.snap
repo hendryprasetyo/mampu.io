@@ -1,0 +1,212 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TodosSection should render correctly 1`] = `
+<div>
+  <div
+    class="bg-card border rounded-xl p-6"
+  >
+    <div
+      class="flex items-center justify-between mb-4"
+    >
+      <h2
+        class="text-lg font-bold flex items-center gap-2"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-circle size-5 text-primary"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+        </svg>
+        Todos (
+        2
+        )
+      </h2>
+      <button
+        class="flex items-center gap-2 px-3 py-1.5 rounded-lg hover:bg-muted transition-colors text-sm font-medium group"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-arrow-up-down size-4"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="m21 16-4 4-4-4"
+          />
+          <path
+            d="M17 20V4"
+          />
+          <path
+            d="m3 8 4-4 4 4"
+          />
+          <path
+            d="M7 4v16"
+          />
+        </svg>
+        <span
+          class="text-xs text-muted-foreground group-hover:text-foreground"
+        >
+          Sort
+        </span>
+      </button>
+    </div>
+    <div
+      class="flex gap-2 mb-4 flex-wrap"
+    >
+      <button
+        class="px-3 py-1 rounded-full text-sm font-medium transition-colors capitalize bg-primary text-primary-foreground"
+      >
+        all
+         (2)
+      </button>
+      <button
+        class="px-3 py-1 rounded-full text-sm font-medium transition-colors capitalize bg-muted text-muted-foreground hover:bg-muted/80"
+      >
+        completed
+         (1)
+      </button>
+      <button
+        class="px-3 py-1 rounded-full text-sm font-medium transition-colors capitalize bg-muted text-muted-foreground hover:bg-muted/80"
+      >
+        pending
+         (1)
+      </button>
+    </div>
+    <div
+      class="space-y-2 max-h-96 overflow-y-auto"
+    >
+      <div
+        class="flex items-start gap-3 p-3 rounded-lg bg-muted/50 hover:bg-muted transition-colors group"
+      >
+        <div
+          class="mt-1 shrink-0 rounded transition-all text-green-500"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-circle-check-big size-5"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M21.801 10A10 10 0 1 1 17 3.335"
+            />
+            <path
+              d="m9 11 3 3L22 4"
+            />
+          </svg>
+        </div>
+        <div
+          class="flex-1 min-w-0"
+        >
+          <p
+            class="text-sm transition-colors line-through text-muted-foreground"
+          >
+            Write documentation
+          </p>
+        </div>
+        <span
+          class="text-xs bg-green-500/20 text-green-700 px-2 py-1 rounded shrink-0"
+        >
+          Done
+        </span>
+      </div>
+      <div
+        class="flex items-start gap-3 p-3 rounded-lg bg-muted/50 hover:bg-muted transition-colors group"
+      >
+        <div
+          class="mt-1 shrink-0 rounded transition-all text-muted-foreground group-hover:text-primary"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-circle size-5"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+            />
+          </svg>
+        </div>
+        <div
+          class="flex-1 min-w-0"
+        >
+          <p
+            class="text-sm transition-colors text-foreground"
+          >
+            Build feature
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`TodosSection should render empty state 1`] = `
+<div>
+  <div
+    class="bg-muted/50 border rounded-xl p-8 text-center"
+  >
+    <svg
+      aria-hidden="true"
+      class="lucide lucide-circle size-12 mx-auto text-muted-foreground mb-3"
+      fill="none"
+      height="24"
+      stroke="currentColor"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="2"
+      viewBox="0 0 24 24"
+      width="24"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <circle
+        cx="12"
+        cy="12"
+        r="10"
+      />
+    </svg>
+    <p
+      class="text-muted-foreground"
+    >
+      No todos available
+    </p>
+  </div>
+</div>
+`;

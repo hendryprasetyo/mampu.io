@@ -1,0 +1,38 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TodosLoading should render correctly 1`] = `
+<div>
+  <div
+    class="rounded-xl border bg-card p-6"
+  >
+    <div
+      class="animate-pulse rounded-md bg-muted mb-4 h-6 w-24"
+      data-slot="skeleton"
+    />
+    <div
+      class="space-y-2"
+    >
+      <div
+        class="animate-pulse bg-muted h-12 w-full rounded"
+        data-slot="skeleton"
+      />
+      <div
+        class="animate-pulse bg-muted h-12 w-full rounded"
+        data-slot="skeleton"
+      />
+      <div
+        class="animate-pulse bg-muted h-12 w-full rounded"
+        data-slot="skeleton"
+      />
+      <div
+        class="animate-pulse bg-muted h-12 w-full rounded"
+        data-slot="skeleton"
+      />
+      <div
+        class="animate-pulse bg-muted h-12 w-full rounded"
+        data-slot="skeleton"
+      />
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,60 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ContactInfoSection should match snapshot 1`] = `
+<div>
+  <div
+    class="grid grid-cols-1 md:grid-cols-2 gap-4"
+  >
+    <div
+      data-testid="contact-section"
+    >
+      <span>
+        Email
+      </span>
+      <span>
+        john@example.com
+      </span>
+    </div>
+    <div
+      data-testid="contact-section"
+    >
+      <span>
+        Phone
+      </span>
+      <span>
+        08123456789
+      </span>
+    </div>
+    <div
+      data-testid="contact-section"
+    >
+      <span>
+        Website
+      </span>
+      <span>
+        example.com
+      </span>
+    </div>
+    <div
+      data-testid="contact-section"
+    >
+      <span>
+        Company
+      </span>
+      <span>
+        OpenAI
+      </span>
+    </div>
+    <div
+      data-testid="contact-section"
+    >
+      <span>
+        City
+      </span>
+      <span>
+        Jakarta
+      </span>
+    </div>
+  </div>
+</div>
+`;

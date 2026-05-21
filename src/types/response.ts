@@ -28,3 +28,16 @@ export interface IUser {
   company: IUserCompany;
   action: never;
 }
+type TBaseTodoPost = {
+  userId: number;
+  id: number;
+  title: string;
+};
+
+export interface ITodoResponse extends TBaseTodoPost {
+  completed: boolean;
+}
+
+export interface IPostResponse extends TBaseTodoPost {
+  body: string;
+}
